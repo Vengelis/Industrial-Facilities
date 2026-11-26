@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "industrial_facilities:deepslate_wolframite_ore",
+      "required": false
+    }
+  ]
+}

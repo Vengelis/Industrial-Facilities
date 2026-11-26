@@ -1,0 +1,13 @@
+{
+  "parent": "minecraft:block/cube",
+  "textures": {
+    "particle": "#side",
+    "down": "industrial_facilities:block/machine_bottom",
+    "up": "industrial_facilities:block/machine_top",
+    "north": "#front",
+    "south": "industrial_facilities:block/machine_back",
+    "west": "#side",
+    "east": "#side",
+    "side": "industrial_facilities:block/machine_side"
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "parent": "industrial_facilities:block/production_machine",
+  "textures": {
+    "front": "industrial_facilities:block/road_mixer_controller"
+  }
+}

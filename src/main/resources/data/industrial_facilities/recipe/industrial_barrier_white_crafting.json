@@ -22,5 +22,10 @@
   "result": {
     "id": "industrial_facilities:industrial_barrier_white",
     "count": 4
-  }
+  },
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:false"
+    }
+  ]
 }

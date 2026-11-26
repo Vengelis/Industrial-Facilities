@@ -1,22 +1,12 @@
 {
-  "type": "industrial_facilities:fabricator",
-  "category": "panels",
+  "type": "industrial_facilities:production",
+  "category": "sign_designer",
   "materials": [
     {
-      "item": "minecraft:iron_ingot",
-      "count": 1
+      "item": "industrial_facilities:aluminium_ingot"
     },
     {
-      "item": "minecraft:lime_dye",
-      "count": 1
-    },
-    {
-      "item": "minecraft:redstone",
-      "count": 1
-    },
-    {
-      "item": "minecraft:glowstone_dust",
-      "count": 1
+      "item": "minecraft:green_dye"
     }
   ],
   "result": {

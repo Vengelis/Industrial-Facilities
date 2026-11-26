@@ -22,5 +22,10 @@
   "result": {
     "id": "industrial_facilities:road_asphalt",
     "count": 8
-  }
+  },
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:false"
+    }
+  ]
 }

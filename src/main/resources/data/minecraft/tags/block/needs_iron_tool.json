@@ -13,6 +13,10 @@
     "industrial_facilities:industrial_door_controller",
     "industrial_facilities:industrial_door_radiation_controller",
     "industrial_facilities:falling_sign",
+    {
+      "id": "industrial_facilities:deepslate_cassiterite_ore",
+      "required": false
+    },
     "industrial_facilities:road_line",
     "industrial_facilities:signal_emitter",
     "industrial_facilities:storage_sign",
@@ -50,6 +54,10 @@
     "industrial_facilities:terminal_badge_bank",
     "industrial_facilities:forbidden_sign",
     "industrial_facilities:down_sign",
+    {
+      "id": "industrial_facilities:cassiterite_ore",
+      "required": false
+    },
     "industrial_facilities:industrial_door_iris_controller",
     "industrial_facilities:warning_sign",
     "industrial_facilities:industrial_door_jaw_controller",
@@ -90,6 +98,10 @@
     "industrial_facilities:up_sign",
     "industrial_facilities:road_diagonal",
     "industrial_facilities:keypass_manager",
+    {
+      "id": "industrial_facilities:bauxite_ore",
+      "required": false
+    },
     "industrial_facilities:road_line_red",
     "industrial_facilities:industrial_door_restricted_frame",
     "industrial_facilities:explosion_sign",
@@ -98,6 +110,10 @@
     "industrial_facilities:industrial_door_glass_frame",
     "industrial_facilities:road_junction_white",
     "industrial_facilities:road_restricted_area_red",
+    {
+      "id": "industrial_facilities:deepslate_bauxite_ore",
+      "required": false
+    },
     "industrial_facilities:road_beveled_corner_red",
     "industrial_facilities:extinguisher_sign",
     "industrial_facilities:road_hazard_white",

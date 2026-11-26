@@ -1,24 +1,28 @@
 {
-  "type": "industrial_facilities:fabricator",
-  "category": "machines",
-  "materials": [
-    {
-      "item": "minecraft:iron_ingot",
-      "count": 5
-    },
-    {
-      "item": "minecraft:redstone",
-      "count": 2
-    },
-    {
-      "item": "minecraft:comparator",
-      "count": 1
-    },
-    {
-      "item": "minecraft:gold_ingot",
-      "count": 1
-    }
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "IAI",
+    "ATR",
+    " CI"
   ],
+  "key": {
+    "A": {
+      "item": "industrial_facilities:aluminium_ingot"
+    },
+    "C": {
+      "item": "minecraft:copper_ingot"
+    },
+    "I": {
+      "item": "minecraft:iron_ingot"
+    },
+    "R": {
+      "item": "minecraft:redstone"
+    },
+    "T": {
+      "item": "industrial_facilities:transistor"
+    }
+  },
   "result": {
     "id": "industrial_facilities:keypass_manager",
     "count": 2

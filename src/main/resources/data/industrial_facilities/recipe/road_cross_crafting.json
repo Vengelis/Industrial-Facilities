@@ -28,5 +28,10 @@
   "result": {
     "id": "industrial_facilities:road_cross",
     "count": 8
-  }
+  },
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:false"
+    }
+  ]
 }

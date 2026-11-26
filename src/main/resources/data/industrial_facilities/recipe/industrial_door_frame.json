@@ -1,16 +1,22 @@
 {
-  "type": "industrial_facilities:fabricator",
-  "category": "machines",
-  "materials": [
-    {
-      "item": "minecraft:iron_ingot",
-      "count": 8
-    },
-    {
-      "item": "minecraft:redstone",
-      "count": 1
-    }
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "I I",
+    "AXA",
+    "I I"
   ],
+  "key": {
+    "A": {
+      "item": "industrial_facilities:aluminium_ingot"
+    },
+    "I": {
+      "item": "minecraft:iron_ingot"
+    },
+    "X": {
+      "item": "minecraft:iron_ingot"
+    }
+  },
   "result": {
     "id": "industrial_facilities:industrial_door_frame",
     "count": 8

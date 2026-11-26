@@ -1,0 +1,7 @@
+{
+  "replace": false,
+  "values": [
+    "industrial_facilities:bauxite_ore",
+    "industrial_facilities:deepslate_bauxite_ore"
+  ]
+}

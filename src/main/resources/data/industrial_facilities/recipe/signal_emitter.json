@@ -1,24 +1,28 @@
 {
-  "type": "industrial_facilities:fabricator",
-  "category": "machines",
-  "materials": [
-    {
-      "item": "minecraft:iron_ingot",
-      "count": 3
-    },
-    {
-      "item": "minecraft:redstone",
-      "count": 4
-    },
-    {
-      "item": "minecraft:repeater",
-      "count": 1
-    },
-    {
-      "item": "minecraft:quartz",
-      "count": 1
-    }
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "ICI",
+    "ATR",
+    " CI"
   ],
+  "key": {
+    "A": {
+      "item": "industrial_facilities:aluminium_ingot"
+    },
+    "C": {
+      "item": "minecraft:copper_ingot"
+    },
+    "I": {
+      "item": "minecraft:iron_ingot"
+    },
+    "R": {
+      "item": "minecraft:redstone"
+    },
+    "T": {
+      "item": "industrial_facilities:transistor"
+    }
+  },
   "result": {
     "id": "industrial_facilities:signal_emitter",
     "count": 1

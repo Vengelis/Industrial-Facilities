@@ -1,20 +1,28 @@
 {
-  "type": "industrial_facilities:fabricator",
-  "category": "machines",
-  "materials": [
-    {
-      "item": "minecraft:iron_ingot",
-      "count": 24
-    },
-    {
-      "item": "minecraft:glass_pane",
-      "count": 9
-    },
-    {
-      "item": "minecraft:redstone",
-      "count": 6
-    }
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "III",
+    "ATR",
+    " CC"
   ],
+  "key": {
+    "A": {
+      "item": "industrial_facilities:aluminium_ingot"
+    },
+    "C": {
+      "item": "minecraft:copper_ingot"
+    },
+    "I": {
+      "item": "minecraft:iron_ingot"
+    },
+    "R": {
+      "item": "minecraft:redstone"
+    },
+    "T": {
+      "item": "industrial_facilities:transistor"
+    }
+  },
   "result": {
     "id": "industrial_facilities:supervision_console",
     "count": 9

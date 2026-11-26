@@ -1,7 +1,9 @@
 package fr.vengelis.industrialfacilities.client.compat.jei;
 
 import fr.vengelis.industrialfacilities.fabricator.FabricatorRecipe;
-import fr.vengelis.industrialfacilities.init.IndustrialFacilitiesModBlocks;
+import java.util.function.Function;
+import net.minecraft.world.item.crafting.Recipe;
+import net.minecraft.world.level.block.Block;
 import mezz.jei.api.gui.builder.IRecipeLayoutBuilder;
 import mezz.jei.api.gui.drawable.IDrawable;
 import mezz.jei.api.gui.ingredient.IRecipeSlotsView;
@@ -16,26 +18,33 @@ import net.minecraft.resources.ResourceLocation;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.item.crafting.RecipeHolder;
 
-final class FabricatorRecipeCategory implements IRecipeCategory<RecipeHolder<FabricatorRecipe>> {
+final class FabricatorRecipeCategory<T extends Recipe<?>> implements IRecipeCategory<RecipeHolder<T>> {
     private static final int COLUMNS = 4;
     private static final int OUTPUT_X = 148;
     private static final int OUTPUT_Y = 16;
     private final IDrawable icon;
     private final IDrawable arrow;
 
-    FabricatorRecipeCategory(IGuiHelper guiHelper) {
-        icon = guiHelper.createDrawableItemLike(IndustrialFacilitiesModBlocks.FABRICATOR.get());
+    private final RecipeType<RecipeHolder<T>> type;
+    private final Block station;
+    private final Function<T, FabricatorRecipe> specification;
+
+    FabricatorRecipeCategory(IGuiHelper guiHelper, RecipeType<RecipeHolder<T>> type, Block station, Function<T, FabricatorRecipe> specification) {
+        this.type = type;
+        this.station = station;
+        this.specification = specification;
+        icon = guiHelper.createDrawableItemLike(station);
         arrow = guiHelper.getRecipeArrow();
     }
 
     @Override
-    public RecipeType<RecipeHolder<FabricatorRecipe>> getRecipeType() {
-        return FabricatorJeiPlugin.TYPE;
+    public RecipeType<RecipeHolder<T>> getRecipeType() {
+        return type;
     }
 
     @Override
     public Component getTitle() {
-        return IndustrialFacilitiesModBlocks.FABRICATOR.get().getName();
+        return station.getName();
     }
 
     @Override public int getWidth() { return 172; }
@@ -43,31 +52,33 @@ final class FabricatorRecipeCategory implements IRecipeCategory<RecipeHolder<Fab
     @Override public IDrawable getIcon() { return icon; }
 
     @Override
-    public ResourceLocation getRegistryName(RecipeHolder<FabricatorRecipe> recipe) {
+    public ResourceLocation getRegistryName(RecipeHolder<T> recipe) {
         return recipe.id();
     }
 
     @Override
-    public void setRecipe(IRecipeLayoutBuilder builder, RecipeHolder<FabricatorRecipe> recipe, IFocusGroup focuses) {
+    public void setRecipe(IRecipeLayoutBuilder builder, RecipeHolder<T> recipe, IFocusGroup focuses) {
+        FabricatorRecipe spec = specification.apply(recipe.value());
         // The item slots make the recipe searchable. Counts are drawn separately so totals above a stack fit.
         int i = 0;
-        for (var item : recipe.value().requirements().keySet()) {
+        for (var item : spec.requirements().keySet()) {
             builder.addInputSlot(inputX(i), inputY(i)).setStandardSlotBackground().addItemStack(new ItemStack(item));
             i++;
         }
         builder.addOutputSlot(OUTPUT_X, OUTPUT_Y).setOutputSlotBackground()
-            .addItemStack(recipe.value().output().copyWithCount(1));
+            .addItemStack(spec.output().copyWithCount(1));
     }
 
     @Override
-    public void draw(RecipeHolder<FabricatorRecipe> recipe, IRecipeSlotsView slots, GuiGraphics graphics, double mouseX, double mouseY) {
+    public void draw(RecipeHolder<T> recipe, IRecipeSlotsView slots, GuiGraphics graphics, double mouseX, double mouseY) {
+        FabricatorRecipe spec = specification.apply(recipe.value());
         arrow.draw(graphics, 119, OUTPUT_Y + (16 - arrow.getHeight()) / 2);
         int i = 0;
-        for (int count : recipe.value().requirements().values()) {
+        for (int count : spec.requirements().values()) {
             drawCount(graphics, count, inputX(i), inputY(i));
             i++;
         }
-        drawCount(graphics, recipe.value().output().getCount(), OUTPUT_X, OUTPUT_Y);
+        drawCount(graphics, spec.output().getCount(), OUTPUT_X, OUTPUT_Y);
     }
 
     private static int inputX(int index) { return 8 + index % COLUMNS * 30; }

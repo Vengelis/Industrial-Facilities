@@ -1,0 +1,16 @@
+{
+  "type": "industrial_facilities:production",
+  "category": "alloy_smelter",
+  "materials": [
+    {
+      "item": "minecraft:iron_ingot"
+    },
+    {
+      "item": "minecraft:coal"
+    }
+  ],
+  "result": {
+    "id": "industrial_facilities:carbon_mix",
+    "count": 1
+  }
+}

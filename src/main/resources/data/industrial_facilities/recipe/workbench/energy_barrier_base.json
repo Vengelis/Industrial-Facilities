@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "ATA",
+    "SSS"
+  ],
+  "key": {
+    "A": {
+      "item": "industrial_facilities:aluminium_ingot"
+    },
+    "S": {
+      "item": "industrial_facilities:steel_ingot"
+    },
+    "T": {
+      "item": "industrial_facilities:transistor"
+    }
+  },
+  "result": {
+    "id": "industrial_facilities:energy_barrier_base",
+    "count": 4
+  }
+}

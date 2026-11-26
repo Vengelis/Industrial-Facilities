@@ -1,10 +1,12 @@
 {
-  "type": "industrial_facilities:fabricator",
-  "category": "panels",
+  "type": "industrial_facilities:production",
+  "category": "sign_designer",
   "materials": [
     {
-      "item": "industrial_facilities:empty_sign",
-      "count": 1
+      "item": "industrial_facilities:aluminium_ingot"
+    },
+    {
+      "item": "minecraft:cyan_dye"
     }
   ],
   "result": {

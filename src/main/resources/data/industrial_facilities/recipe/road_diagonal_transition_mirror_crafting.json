@@ -34,5 +34,10 @@
   "result": {
     "id": "industrial_facilities:road_diagonal_transition_mirror",
     "count": 8
-  }
+  },
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:false"
+    }
+  ]
 }

@@ -34,5 +34,10 @@
   "result": {
     "id": "industrial_facilities:road_hazard_red",
     "count": 8
-  }
+  },
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:false"
+    }
+  ]
 }

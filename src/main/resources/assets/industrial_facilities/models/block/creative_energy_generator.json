@@ -1,0 +1,9 @@
+{
+  "parent": "industrial_facilities:block/production_machine",
+  "textures": {
+    "front": "industrial_facilities:block/creative_energy_generator",
+    "east": "industrial_facilities:block/creative_energy_generator",
+    "west": "industrial_facilities:block/creative_energy_generator",
+    "south": "industrial_facilities:block/creative_energy_generator"
+  }
+}

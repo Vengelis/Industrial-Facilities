@@ -22,5 +22,10 @@
   "result": {
     "id": "industrial_facilities:road_diagonal",
     "count": 8
-  }
+  },
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:false"
+    }
+  ]
 }

@@ -1,0 +1,20 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "material": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "industrial_facilities:aluminium_dust"
+          }
+        ]
+      }
+    }
+  },
+  "rewards": {
+    "recipes": [
+      "industrial_facilities:aluminium_dust_smelting"
+    ]
+  }
+}

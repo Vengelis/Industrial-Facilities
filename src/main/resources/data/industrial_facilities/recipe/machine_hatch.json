@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " H ",
+    "SFS",
+    " C "
+  ],
+  "key": {
+    "C": {
+      "item": "minecraft:copper_ingot"
+    },
+    "F": {
+      "item": "industrial_facilities:steel_machine_casing"
+    },
+    "H": {
+      "item": "minecraft:hopper"
+    },
+    "S": {
+      "item": "industrial_facilities:steel_ingot"
+    }
+  },
+  "result": {
+    "id": "industrial_facilities:machine_hatch",
+    "count": 1
+  }
+}

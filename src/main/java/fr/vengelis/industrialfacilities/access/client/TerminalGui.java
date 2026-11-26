@@ -12,6 +12,7 @@ import org.lwjgl.glfw.GLFW;
 /** Shared panel and action controls for the industrial terminals. */
 public final class TerminalGui {
     public static final int ACTION_HEIGHT = 20;
+    public static final int DOOR_HEADER = 0xFF745F38;
     public static final int TEAL_HEADER = 0xFF285B66;
     public static final int MUTED = 0x97A6AE;
     public static final int ACCENT = 0x7BD3DB;

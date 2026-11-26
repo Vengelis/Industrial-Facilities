@@ -19,21 +19,27 @@ description="A Minecraft mod adding various blocks and items useful for industri
 # End of user code block custom mixins
 
 [[dependencies.industrial_facilities]]
-    modId="neoforge"
-    type="required"
-    versionRange="[21.1.232,)"
-    ordering="AFTER"
-    side="BOTH"
+modId="neoforge"
+type="required"
+versionRange="[21.1.232,)"
+ordering="AFTER"
+side="BOTH"
 
 [[dependencies.industrial_facilities]]
-    modId="minecraft"
-    type="required"
-    versionRange="[1.21.1]"
-    ordering="AFTER"
-    side="BOTH"
+modId="minecraft"
+type="required"
+versionRange="[1.21.1]"
+ordering="AFTER"
+side="BOTH"
 
 
 
 
 # Start of user code block dependencies configuration
+[[dependencies.industrial_facilities]]
+modId="ponder"
+type="optional"
+versionRange="[1.0.81,)"
+ordering="AFTER"
+side="CLIENT"
 # End of user code block dependencies configuration

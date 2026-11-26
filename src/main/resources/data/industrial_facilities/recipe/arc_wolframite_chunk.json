@@ -1,0 +1,13 @@
+{
+  "type": "industrial_facilities:production",
+  "category": "arc_furnace_controller",
+  "materials": [
+    {
+      "item": "industrial_facilities:wolframite_chunk"
+    }
+  ],
+  "result": {
+    "id": "industrial_facilities:tungsten_ingot",
+    "count": 1
+  }
+}

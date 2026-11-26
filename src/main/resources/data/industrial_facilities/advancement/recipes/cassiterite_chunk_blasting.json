@@ -1,0 +1,20 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "material": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "industrial_facilities:cassiterite_chunk"
+          }
+        ]
+      }
+    }
+  },
+  "rewards": {
+    "recipes": [
+      "industrial_facilities:cassiterite_chunk_blasting"
+    ]
+  }
+}

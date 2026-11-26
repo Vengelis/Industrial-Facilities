@@ -389,7 +389,7 @@ public class AccessScreen extends AbstractContainerScreen<AccessMenu> {
     @Override protected void renderBg(GuiGraphics g,float partial,int mouseX,int mouseY){
         int x=leftPos,y=topPos;
         TerminalGui.panel(g,x,y,imageWidth,imageHeight,
-            menu.mode==AccessMenu.READER?0xFF733F42:menu.mode==AccessMenu.DOOR?0xFF745F38:TerminalGui.TEAL_HEADER);
+            menu.mode==AccessMenu.READER?0xFF733F42:menu.mode==AccessMenu.DOOR?TerminalGui.DOOR_HEADER:TerminalGui.TEAL_HEADER);
         if (showingDevices) deviceList.renderBackground(g, x, y);
         if(menu.mode==AccessMenu.ENCODER){
             if (showingFrequencies)

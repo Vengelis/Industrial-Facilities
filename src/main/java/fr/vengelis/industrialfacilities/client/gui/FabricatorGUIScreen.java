@@ -220,7 +220,7 @@ public class FabricatorGUIScreen extends AbstractContainerScreen<FabricatorGUIMe
         g.fill(slot.x, slot.y, slot.x + 16, slot.y + 16, 0x187e8d91);
     }
     @Override protected void renderLabels(GuiGraphics g, int mouseX, int mouseY) {
-        g.drawString(font, "FABRICATOR", 20, 10, TEXT, false);
+        g.drawString(font, title, 20, 10, TEXT, false);
         String categoryName = categories.stream().filter(category -> category.id().equals(selectedCategory)).map(Category::label).findFirst().orElse("");
         g.drawString(font, font.plainSubstrByWidth(categoryName + " / " + shown.size(), imageWidth - 122), 110, 11, MUTED, false);
         g.drawString(font, tr("inventory"), layout.inventoryX(), layout.inventoryY() - 12, MUTED, false);

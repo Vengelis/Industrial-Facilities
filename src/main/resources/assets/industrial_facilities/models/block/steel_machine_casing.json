@@ -1,0 +1,9 @@
+{
+  "parent": "industrial_facilities:block/production_machine",
+  "textures": {
+    "front": "industrial_facilities:block/steel_machine_casing",
+    "east": "industrial_facilities:block/steel_machine_casing",
+    "west": "industrial_facilities:block/steel_machine_casing",
+    "south": "industrial_facilities:block/steel_machine_casing"
+  }
+}

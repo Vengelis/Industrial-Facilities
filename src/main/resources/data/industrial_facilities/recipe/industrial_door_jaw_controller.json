@@ -1,20 +1,31 @@
 {
-  "type": "industrial_facilities:fabricator",
-  "category": "machines",
-  "materials": [
-    {
-      "item": "industrial_facilities:industrial_door_dark_controller",
-      "count": 1
-    },
-    {
-      "item": "minecraft:iron_ingot",
-      "count": 1
-    },
-    {
-      "item": "minecraft:redstone",
-      "count": 1
-    }
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "ITI",
+    "AXA",
+    "CRC"
   ],
+  "key": {
+    "A": {
+      "item": "industrial_facilities:aluminium_ingot"
+    },
+    "C": {
+      "item": "minecraft:copper_ingot"
+    },
+    "I": {
+      "item": "minecraft:iron_ingot"
+    },
+    "R": {
+      "item": "minecraft:redstone"
+    },
+    "T": {
+      "item": "industrial_facilities:transistor"
+    },
+    "X": {
+      "item": "minecraft:piston"
+    }
+  },
   "result": {
     "id": "industrial_facilities:industrial_door_jaw_controller",
     "count": 1

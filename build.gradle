@@ -41,6 +41,24 @@ tasks.named('processResources') {
 }
 base.archivesName = "IndustrialFacilities"
 
+// MCreator regenerates the base dictionaries. Keep names for custom Java content
+// and corrected legacy labels in the same language resource that Minecraft loads.
+def productionNames = layout.projectDirectory.dir('src/main/production-lang')
+def langPath = 'assets/industrial_facilities/lang'
+def generatedNames = layout.projectDirectory.dir("src/main/resources/${langPath}")
+tasks.named('processResources') {
+    inputs.dir(productionNames).withPathSensitivity(PathSensitivity.RELATIVE)
+    def outputNames = new File(destinationDir, langPath)
+    doLast {
+        productionNames.asFile.eachFileMatch(~/.*\.json/) { fragment ->
+            def parser = new groovy.json.JsonSlurper()
+            def names = parser.parse(new File(generatedNames.asFile, fragment.name), 'UTF-8')
+            names.putAll(parser.parse(fragment, 'UTF-8'))
+            new File(outputNames, fragment.name).setText(groovy.json.JsonOutput.toJson(names), 'UTF-8')
+        }
+    }
+}
+
 java.toolchain.languageVersion = JavaLanguageVersion.of(21)
 
 neoForge {
@@ -81,6 +99,10 @@ tasks.withType(JavaCompile).configureEach {
 apply from: 'mcreator.gradle'
 
 repositories {
+    exclusiveContent {
+        forRepository { maven { url = 'https://maven.createmod.net' } }
+        filter { includeGroup 'net.createmod.ponder' }
+    }
     maven {
         name = 'BlameJared'
         url = 'https://maven.blamejared.com/'
@@ -91,6 +113,7 @@ repositories {
 // JEI discovers the integration on the client when installed. It is never bundled.
 def localJeiJar = providers.gradleProperty('jeiJar')
 dependencies {
+    compileOnly('net.createmod.ponder:ponder-neoforge:1.0.81+mc1.21.1') { transitive = false }
     compileOnly(localJeiJar.isPresent() ? files(localJeiJar.get()) :
         'mezz.jei:jei-1.21.1-neoforge-api:19.57.0.446')
 }

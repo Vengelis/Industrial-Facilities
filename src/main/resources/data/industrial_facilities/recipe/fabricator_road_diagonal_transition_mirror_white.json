@@ -1,6 +1,6 @@
 {
-  "type": "industrial_facilities:fabricator",
-  "category": "road",
+  "type": "industrial_facilities:production",
+  "category": "road_decorator",
   "materials": [
     {
       "item": "minecraft:paper",

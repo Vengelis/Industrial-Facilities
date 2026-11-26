@@ -1,0 +1,36 @@
+{
+  "variants": {
+    "facing=north,output=false": {
+      "model": "industrial_facilities:block/machine_hatch",
+      "y": 0
+    },
+    "facing=east,output=false": {
+      "model": "industrial_facilities:block/machine_hatch",
+      "y": 90
+    },
+    "facing=south,output=false": {
+      "model": "industrial_facilities:block/machine_hatch",
+      "y": 180
+    },
+    "facing=west,output=false": {
+      "model": "industrial_facilities:block/machine_hatch",
+      "y": 270
+    },
+    "facing=north,output=true": {
+      "model": "industrial_facilities:block/machine_hatch_out",
+      "y": 0
+    },
+    "facing=east,output=true": {
+      "model": "industrial_facilities:block/machine_hatch_out",
+      "y": 90
+    },
+    "facing=south,output=true": {
+      "model": "industrial_facilities:block/machine_hatch_out",
+      "y": 180
+    },
+    "facing=west,output=true": {
+      "model": "industrial_facilities:block/machine_hatch_out",
+      "y": 270
+    }
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " S ",
+    "SIS",
+    " S "
+  ],
+  "key": {
+    "I": {
+      "item": "minecraft:iron_ingot"
+    },
+    "S": {
+      "item": "industrial_facilities:steel_ingot"
+    }
+  },
+  "result": {
+    "id": "industrial_facilities:steel_machine_casing",
+    "count": 4
+  }
+}

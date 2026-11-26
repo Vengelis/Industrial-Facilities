@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "ITI",
+    "IBI",
+    "ITI"
+  ],
+  "key": {
+    "B": {
+      "item": "minecraft:iron_block"
+    },
+    "I": {
+      "item": "minecraft:iron_ingot"
+    },
+    "T": {
+      "item": "industrial_facilities:transistor"
+    }
+  },
+  "result": {
+    "id": "industrial_facilities:alloy_smelter",
+    "count": 1
+  }
+}

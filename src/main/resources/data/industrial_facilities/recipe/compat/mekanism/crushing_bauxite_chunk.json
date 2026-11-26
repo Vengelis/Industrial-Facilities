@@ -1,0 +1,17 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "mekanism"
+    }
+  ],
+  "type": "mekanism:crushing",
+  "input": {
+    "item": "industrial_facilities:bauxite_chunk",
+    "count": 1
+  },
+  "output": {
+    "id": "industrial_facilities:aluminium_dust",
+    "count": 2
+  }
+}

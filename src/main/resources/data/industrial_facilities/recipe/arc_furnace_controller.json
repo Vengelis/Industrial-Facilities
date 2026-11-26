@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "STS",
+    "CFC",
+    "SRS"
+  ],
+  "key": {
+    "C": {
+      "item": "minecraft:copper_ingot"
+    },
+    "F": {
+      "item": "industrial_facilities:steel_machine_casing"
+    },
+    "R": {
+      "item": "minecraft:redstone"
+    },
+    "S": {
+      "item": "industrial_facilities:steel_ingot"
+    },
+    "T": {
+      "item": "industrial_facilities:transistor"
+    }
+  },
+  "result": {
+    "id": "industrial_facilities:arc_furnace_controller",
+    "count": 1
+  }
+}
